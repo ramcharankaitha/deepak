@@ -1,0 +1,12 @@
+{
+  "name": "profit-home-gym",
+  "version": "1.0.0",
+  "description": "Professional Home Workout App",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
